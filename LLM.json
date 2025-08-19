@@ -1,0 +1,28 @@
+{
+	"models": [
+		{
+			"provider": "Google",
+			"model": "gemini-1.5-flash",
+			"display_name": "Google Gemini 1.5 Flash",
+			"description": "Fast and efficient model for general-purpose tasks with good performance",
+			"type": "llm",
+			"api_config": {
+				"api_key_env": "GEMINI_API_KEY",
+				"timeout": 30
+			},
+			"model_parameters": {
+				"temperature": 0.7,
+				"max_tokens": 8192,
+				"top_p": 0.9,
+				"top_k": 40,
+				"stop_sequences": [],
+				"safety_settings": {
+					"harassment": "BLOCK_MEDIUM_AND_ABOVE",
+					"hate_speech": "BLOCK_MEDIUM_AND_ABOVE",
+					"sexually_explicit": "BLOCK_MEDIUM_AND_ABOVE",
+					"dangerous_content": "BLOCK_MEDIUM_AND_ABOVE"
+				}
+			}
+		}
+	]
+}
