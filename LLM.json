@@ -23,6 +23,76 @@
 					"dangerous_content": "BLOCK_MEDIUM_AND_ABOVE"
 				}
 			}
+		},
+		{
+			"provider": "OpenAI",
+			"model": "gpt-3.5-turbo",
+			"display_name": "OpenAI GPT-3.5 Turbo",
+			"description": "Fast and cost-effective OpenAI model for general tasks",
+			"type": "llm",
+			"api_config": {
+				"api_key_env": "OPENAI_API_KEY",
+				"timeout": 30
+			},
+			"model_parameters": {
+				"temperature": 0.8,
+				"max_tokens": 4096,
+				"top_p": 0.95,
+				"top_k": 50,
+				"stop_sequences": []
+			}
+		},
+		{
+			"provider": "OpenAI",
+			"model": "gpt-4",
+			"display_name": "OpenAI GPT-4",
+			"description": "High-quality OpenAI model for complex reasoning tasks",
+			"type": "llm",
+			"api_config": {
+				"api_key_env": "OPENAI_API_KEY",
+				"timeout": 60
+			},
+			"model_parameters": {
+				"temperature": 0.6,
+				"max_tokens": 8192,
+				"top_p": 0.9,
+				"top_k": 40,
+				"stop_sequences": []
+			}
+		},
+		{
+			"provider": "Ollama",
+			"model": "llama2",
+			"display_name": "Local Llama 2",
+			"description": "Local Llama 2 model running on Ollama",
+			"type": "llm",
+			"api_config": {
+				"timeout": 120
+			},
+			"model_parameters": {
+				"temperature": 0.7,
+				"max_tokens": 4096,
+				"top_p": 0.9,
+				"top_k": 40,
+				"stop_sequences": []
+			}
+		},
+		{
+			"provider": "Ollama",
+			"model": "codellama",
+			"display_name": "Local Code Llama",
+			"description": "Code-specialized Llama model running locally",
+			"type": "llm",
+			"api_config": {
+				"timeout": 180
+			},
+			"model_parameters": {
+				"temperature": 0.5,
+				"max_tokens": 8192,
+				"top_p": 0.85,
+				"top_k": 30,
+				"stop_sequences": []
+			}
 		}
 	]
 }
